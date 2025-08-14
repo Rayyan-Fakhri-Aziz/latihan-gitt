@@ -1,0 +1,162 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="../dist/output.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-400">
+  
+  <!-- Navbar -->
+    <header class="bg-white p-3 sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="text-xl font-bold text-tangan-text">
+                    <span>Laris</span><span class="font-pacifico">Manis</span>
+                </div>
+            </div>
+            
+            <div class="flex-grow mx-4">
+                <div class="relative">
+                    <input type="text" placeholder="Cari di LarisManis" class="w-full py-1 px-4 rounded-full border border-gray-300">
+                   
+                    </button>
+                </div>
+            </div>
+            
+            <div class="flex items-center space-x-4">
+                <a href="#">
+                    <i class="fas fa-shopping-cart text-xl"></i>
+                </a>
+                
+                <div class="flex items-center">
+                    <div class="bg-pink-200 rounded px-3 py-1 flex items-center space-x-2">
+                        <a href="login.html" class="text-tangan-dark-brown font-medium cursor-pointer">Sign in</span>
+                    </div>
+                        
+                        <div class="bg-purple-400 rounded px-3 py-1 flex items-center space-x-2">
+                            <a href="register.html" class="text-tangan-dark-brown font-medium cursor-pointer">sign up</span>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Why LarisManis  -->
+    <section class="container mx-auto px-4 my-12 text-center">
+        <h2 class="text-3xl font-bold mb-6 ">Kenapa harus <span class="text-black">LarisManis</span>?</h2>
+        
+        <div class="max-w-3xl mx-auto mb-12">  
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat ipsum nobis assumenda laudantium ut modi numquam sapiente esse commodi? Excepturi suscipit quam minima, quod sint impedit nulla enim ullam fugiat?
+            </p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!--  1 -->
+            <div class="bg-white rounded-xl p-6 text-left">
+                <div class="flex justify-center mb-4">
+                    <div class="bg-gray-400 p-2 rounded-full">  
+                            <i class="fas fa-map-marker-alt text-tangan-feature text-xl"></i>                      
+                    </div>
+                </div>
+                <h3 class="text-lg font-bold text-black mb-2">Tersedia berbagai produk Indonesia</h3>
+                <p class="text-sm">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod sit quos beatae voluptas ea assumenda perspiciatis tempore.</p>
+            </div>
+            
+            <!-- 2 -->
+            <div class="bg-white rounded-xl p-6 text-left">
+                <div class="flex justify-center mb-4">
+                    <div class="bg-gray-400 p-2 rounded-full">
+                            <i class="fas fa-store text-xl"></i>                       
+                    </div>
+                </div>
+                <h3 class="text-lg font-bold text-black mb-2">Dapatkan Karya Lokal ke Seluruh Indonesia</h3>
+                <p class=" text-sm">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod sit quos beatae voluptas ea assumenda perspiciatis tempore.</p>
+            </div>
+            
+            
+            <!-- 3 -->
+            <div class="bg-white rounded-xl p-6 text-left">
+                <div class="flex justify-center mb-4">
+                    <div class="bg-gray-400 p-2 rounded-full">
+                        <i class="fas fa-truck text-xl"></i>
+                    </div>
+                </div>
+                <h3 class="text-lg font-bold text-black mb-2">Produk Lokal Akses Nasional</h3>
+                <p class="text-tangan-cream text-sm">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod sit quos beatae voluptas ea assumenda perspiciatis tempore.</p>
+            </div>
+        </div>
+    </section>
+
+<div class="h-1 bg-white w-full my-8"></div>
+
+<div>
+    <h1 class="font-bold text-center mb-4 text-2xl">Populer Produk</h1>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-3 bg-gray-400" id="container""></div>
+<script src="script.js"></script>
+
+<div class="h-1 bg-white w-full my-8"></div>
+
+<!-- Footer -->
+<footer class="bg-white py-8">
+    <div class="container mx-auto px-4">
+        <div class="flex flex-wrap">
+            <div class="w-full md:w-1/4 mb-6 md:mb-0">
+                <h3 class=" font-bold mb-4">LarisManis</h3>
+                <ul class="text-sm space-y-2">
+                    <li><a href="#" class="hover:underline">Tentang LarisManis</a></li>
+                    <li><a href="#" class="hover:underline">Blog</a></li>
+                    <li><a href="#" class="hover:underline">Kebijakan</a></li>
+                    <li><a href="#" class="hover:underline">Mitra Kami</a></li>
+                    <li><a href="#" class="hover:underline">Promo Gudang</a></li>
+                </ul>
+            </div>
+            
+            <div class="w-full md:w-1/4 mb-6 md:mb-0">
+                <h3 class=" font-bold mb-4">Bantuan dan Panduan</h3>
+                <ul class="text-sm  space-y-2">
+                    <li><a href="#" class="hover:underline">Syarat dan Ketentuan</a></li>
+                    <li><a href="#" class="hover:underline">Kebijakan Privasi</a></li>
+                    <li><a href="#" class="hover:underline">Pertanyaan Toko</a></li>
+                </ul>
+            </div>
+            
+            <div class="w-full md:w-1/4 mb-6 md:mb-0">
+                <h3 class="font-bold mb-4">Ikuti Kami</h3>
+                <div class="flex space-x-3">
+                    <a href="#" class="">
+                        <i class="fab fa-instagram text-xl"></i>
+                    </a>
+                    <a href="#" class="">
+                        <i class="fab fa-facebook text-xl"></i>
+                    </a> 
+                    <a href="#" class="">
+                        <i class="fab fa-twitter text-xl"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="w-full md:w-1/4">
+                <img src="img/Adobe Express - file.png" alt="ilustrasi" class="max-w-full">
+            </div>
+        </div>
+        
+        <div class="mt-8 border-t pt-10">
+            <div class="flex flex-wrap justify-between items-center">
+                <div class="text-xs font-bold ">
+                    &copy; 2025 , PT. LarisManis
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js" integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq" crossorigin="anonymous"></script>
+<script src="../path/to/flowbite/dist/flowbite.min.js"></script>
+</body>
+</html>
